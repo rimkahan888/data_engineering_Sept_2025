@@ -3,8 +3,10 @@ This project is made for exploration about DockerOperator in Airflow.
 
 # Requirements
 - Docker
-- Astronomer CLI
-- dbt-clickhouse
+- Astronomer CLI or local Airflow installation
+- MongoDB
+- Clickhouse
+- dbt
 - Pyenv (Optional)
 
 # How To Setup
